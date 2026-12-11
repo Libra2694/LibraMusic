@@ -83,11 +83,14 @@ graph TD
 ## 🚀 Download & Installation (Panduan Instalasi)
 
 ### 📥 Direct Installation (Instalasi Langsung)
-Unduh dan pasang langsung file APK siap pakai di perangkat Android Anda:
-1. Kunjungi halaman [GitHub Releases](https://github.com/Libra2694/LibraMusic/releases) repositori ini.
-2. Unduh file APK rilis terbaru: **`LibraMusic.apk`**.
-3. Buka file APK tersebut di ponsel Android Anda dan izinkan instalasi aplikasi dari sumber ini (*Install from Unknown Sources*).
-4. Buka aplikasi dan nikmati jutaan musik favorit Anda secara gratis dan bebas iklan!
+Unduh dan pasang langsung file APK siap pakai di perangkat Android Anda melalui salah satu jalur berikut:
+*   🌐 **Web Portal Resmi (Rekomendasi):** [https://libra-portalweb.netlify.app/aplikasi/libra-music/](https://libra-portalweb.netlify.app/aplikasi/libra-music/)
+*   📦 **GitHub Releases (Mirror & Changelog):** [https://github.com/Libra2694/LibraMusic/releases](https://github.com/Libra2694/LibraMusic/releases)
+
+**Cara Pemasangan:**
+1. Unduh file APK rilis terbaru (**`LibraMusic-v1.16.9.apk`**) dari Web Portal atau GitHub Releases.
+2. Buka file APK tersebut di ponsel Android Anda dan izinkan instalasi aplikasi dari sumber ini (*Install from Unknown Sources*).
+3. Buka aplikasi dan nikmati jutaan musik favorit Anda secara gratis dan bebas iklan!
 
 ### 📋 Spesifikasi & Persyaratan Sistem
 *   **Platform:** Android (ARM64 / ARMv7 / x86_64)
@@ -109,6 +112,7 @@ Libra Music sangat menjunjung tinggi privasi pengguna:
 ## 🛡️ License & Developed By
 
 *   **Developer:** Libra Tech Team
+*   **Website & Portal:** [https://libra-portalweb.netlify.app/aplikasi/libra-music/](https://libra-portalweb.netlify.app/aplikasi/libra-music/)
 *   **Repository:** [https://github.com/Libra2694/LibraMusic](https://github.com/Libra2694/LibraMusic)
 *   **Support & Traktir Kopi:** [https://saweria.co/libra2694](https://saweria.co/libra2694)
 *   **License:** [MIT License](LICENSE) - Bebas digunakan dan dikembangkan untuk kebaikan bersama.
