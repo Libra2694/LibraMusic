@@ -44,11 +44,11 @@
 
 | Splash Screen | Beranda (Home) | Eksplor Genre | Player & Lirik |
 | :---: | :---: | :---: | :---: |
-| ![Splash](assets/screenshots/splash.jpg) | ![Beranda](assets/screenshots/home.jpg) | ![Eksplor](assets/screenshots/explore.jpg) | ![Player](assets/screenshots/player.png) |
+| ![Splash](screenshots/splash.jpg) | ![Beranda](screenshots/home.jpg) | ![Eksplor](screenshots/explore.jpg) | ![Player](screenshots/player.png) |
 
 | Koleksi Favorit | Pengaturan | Lapor Kendala | Tentang & Support |
 | :---: | :---: | :---: | :---: |
-| ![Koleksi](assets/screenshots/collection.jpg) | ![Settings](assets/screenshots/settings.jpg) | ![Report Bug](assets/screenshots/report_bug.png) | ![About](assets/screenshots/about.jpg) |
+| ![Koleksi](screenshots/collection.jpg) | ![Settings](screenshots/settings.jpg) | ![Report Bug](screenshots/report_bug.png) | ![About](screenshots/about.jpg) |
 
 ---
 
