@@ -1,48 +1,44 @@
-# 🎵 Libra Music - Ad-Free Music Streaming & Synced Lyrics App
+# Libra Music — Ad-Free Music Streaming & Synced Lyrics
 
-> **An elegant, ad-free music streaming player with real-time synchronized lyrics, background audio service, and modern Deep Obsidian UI.**
-> 
+> **Pemutar & streaming musik bebas iklan dengan lirik real-time, background playback, dan tampilan gelap Deep Obsidian.**
+>
 > *Developed by Libra Tech Team*
 
 ---
 
-## 🇮🇩 Ringkasan Proyek (Bahasa Indonesia)
+## Ringkasan Proyek (Bahasa Indonesia)
 
-**Libra Music** adalah aplikasi pemutar dan streaming musik modern yang dirancang untuk menghadirkan pengalaman mendengarkan musik yang murni, jernih, dan bebas gangguan iklan. Dibangun dengan framework **Flutter (Dart 3)** dan dioptimalkan dengan **Android Background Audio Service**, Libra Music memungkinkan lo menikmati jutaan katalog lagu dengan lirik karaoke real-time yang menyatu di layar, bahkan saat ponsel terkunci.
+**Libra Music** adalah aplikasi streaming dan pemutar musik yang dibuat untuk pengalaman dengar yang nyaman, jernih, dan bebas dari gangguan iklan. Dibangun menggunakan **Flutter (Dart 3)** dengan dukungan **Android Background Audio Service**, kamu bisa memutar jutaan lagu lengkap dengan lirik karaoke yang berjalan otomatis, bahkan saat layar HP terkunci.
 
-### 🌟 Fitur Utama
-1. **🚫 100% Bebas Iklan (Ad-Free Experience):** Nikmati musik tanpa jeda iklan audio maupun pop-up banner komersial yang mengganggu.
-2. **🎧 Background Playback & Lock Screen Controls:** Musik tetap berputar mulus tanpa terputus saat membuka aplikasi lain atau saat layar ponsel dimatikan, lengkap dengan notifikasi kontrol media native Android.
-3. **📜 Lirik Real-Time Sinkron (Karaoke Mode):** Integrasi lirik sinkron otomatis per detik dari layanan database lirik terintegrasi dengan auto-scroll dan penyorotan baris aktif.
-4. **🎨 Desain Deep Obsidian (Anti-Carditis UI):** Antarmuka gelap alami yang mewah dengan aksen *Emerald Glow*, nyaman untuk mata dan hemat konsumsi baterai layar AMOLED.
-5. **💾 Offline Storage & Smart Cache:** Lagu favorit, riwayat putar, dan antrean tersimpan secara aman dan instan di penyimpanan lokal perangkat tanpa perlu registrasi akun.
-6. **🐞 Lapor Masalah & Masukan In-App:** Formulir terintegrasi langsung ke email pengembang untuk menyampaikan kendala pemutaran, request lagu, atau saran fitur.
-7. **☕ Dukungan Pengembang:** Dukung keberlanjutan pengembangan aplikasi langsung lewat Saweria (QRIS / E-Wallet).
-
----
-
-## 🇬🇧 Project Overview (English)
-
-**Libra Music** is an elegant, modern music streaming and playback application crafted to deliver an uninterrupted, ad-free audio experience. Engineered with **Flutter (Dart 3)** and powered by an **Android Background Audio Service**, Libra Music allows you to explore millions of songs with real-time synchronized lyrics on screen, even while multitasking or with your screen locked.
-
-### 🌟 Core Features
-1. **🚫 100% Ad-Free:** Zero audio interruptions, banners, or commercial trackers.
-2. **🎧 Background Playback & Native Media Notifications:** Uninterrupted audio playback with lock screen controls and system media session integration.
-3. **📜 Real-Time Synced Lyrics:** Karaoke-style lyrics synchronized word-by-word/second-by-second powered by an integrated lyrics synchronization engine.
-4. **🎨 Deep Obsidian Dark Theme:** Eye-pleasing, battery-friendly dark aesthetic with vibrant Emerald Glow accents.
-5. **💾 Local-First Persistence:** Your favorite playlists, history, and cache are preserved locally on-device without requiring account sign-ins.
-6. **🐞 In-App Feedback & Bug Reporting:** Native feedback modal communicating directly with developer inboxes via a secure direct-to-email API.
-7. **☕ Community Support:** Support future development directly via Saweria (QRIS / Indonesian E-Wallets).
+### Fitur Utama
+1. **100% Bebas Iklan:** Putar musik sepuasnya tanpa jeda iklan audio atau banner pop-up yang mengganggu.
+2. **Background Playback & Kontrol Layar Kunci:** Musik tetap jalan mulus saat kamu buka aplikasi lain atau matikan layar, lengkap dengan kontrol media di notifikasi Android.
+3. **Lirik Real-Time Sinkron:** Lirik otomatis bergulir mengikuti detik lagu dengan penyorotan baris yang sedang dinyanyikan.
+4. **Tema Deep Obsidian:** Tampilan gelap yang nyaman di mata dan lebih hemat baterai untuk layar AMOLED.
+5. **Simpan Lokal & Cache Pintar:** Lagu favorit dan riwayat putar langsung tersimpan di perangkat tanpa perlu daftar atau login akun.
+6. **Lapor Masalah Langsung dari Aplikasi:** Kirim laporan bug, kendala lagu, atau saran fitur langsung ke email developer lewat form di menu Pengaturan.
+7. **Dukung Pengembang:** Dukungan sukarela tersedia lewat Saweria (QRIS / E-Wallet).
 
 ---
 
-## 📸 Screenshots (Tampilan Aplikasi)
+## Project Overview (English)
 
-> [!TIP]
-> **Tampilan Nyata Aplikasi di Perangkat Android:**
-> Tangkapan layar antarmuka Libra Music dalam mode gelap Deep Obsidian.
+**Libra Music** is a clean, ad-free music streaming and playback app built for uninterrupted listening. Powered by **Flutter (Dart 3)** and an **Android Background Audio Service**, it lets you stream millions of tracks with real-time synchronized lyrics, even while multitasking or with your screen locked.
 
-| Splash Screen | Beranda (Home) | Eksplor Genre | Player & Lirik |
+### Core Features
+1. **100% Ad-Free:** No audio ads, pop-up banners, or commercial trackers.
+2. **Background Playback & Media Controls:** Smooth playback with native Android notification and lock screen controls.
+3. **Real-Time Synced Lyrics:** Karaoke-style lyrics that auto-scroll in sync with the track.
+4. **Deep Obsidian Dark UI:** Comfortable dark theme designed for readability and AMOLED battery efficiency.
+5. **Local-First Storage:** Favorites, playback history, and cache stay on your device—no account sign-up required.
+6. **In-App Bug Reporting:** Send feedback or issue reports directly to the developer from the Settings menu.
+7. **Community Support:** Optional developer support via Saweria (QRIS / E-Wallets).
+
+---
+
+## Screenshots
+
+| Splash Screen | Beranda | Eksplor Genre | Player & Lirik |
 | :---: | :---: | :---: | :---: |
 | ![Splash](screenshots/splash.jpg) | ![Beranda](screenshots/home.jpg) | ![Eksplor](screenshots/explore.jpg) | ![Player](screenshots/player.png) |
 
@@ -52,7 +48,7 @@
 
 ---
 
-## 🛠️ Tech Stack & Architecture (Teknologi & Arsitektur)
+## Teknologi & Arsitektur
 
 ```mermaid
 graph TD
@@ -70,51 +66,47 @@ graph TD
     style F fill:#9C27B0,stroke:#333,stroke-width:2px,color:#fff
 ```
 
-*   **UI Framework:** [Flutter](https://flutter.dev) (Dart 3)
-*   **Audio Engine:** Native Android Background Audio Service & MediaSession
-*   **Stream & Search Engine:** Cloud Audio Streaming & Search API
-*   **Lyrics Provider:** Real-Time Synchronized Lyrics Engine
-*   **Local Storage:** On-device Persistent Storage (Favorites, History, & Preferences)
-*   **Networking & Feedback:** Secure HTTPS REST API & Direct Feedback Service
-*   **Image Caching:** Smart Local Artwork Cache
+* **UI Framework:** [Flutter](https://flutter.dev) (Dart 3)
+* **Audio Engine:** Native Android Background Audio Service & MediaSession
+* **Stream & Search Engine:** Cloud Audio Streaming & Search API
+* **Lyrics Provider:** Real-Time Synchronized Lyrics Engine
+* **Local Storage:** On-device Persistent Storage (Favorites, History, & Preferences)
+* **Networking & Feedback:** Secure HTTPS REST API & Direct Feedback Service
+* **Image Caching:** Smart Local Artwork Cache
 
 ---
 
-## 🚀 Download & Installation (Panduan Instalasi)
+## Download & Instalasi
 
-### 📥 Direct Installation (Instalasi Langsung)
-Unduh dan pasang langsung file APK siap pakai di perangkat Android Anda melalui salah satu jalur berikut:
-*   🌐 **Web Portal Resmi (Rekomendasi):** [https://libra-portalweb.netlify.app/aplikasi/libra-music/](https://libra-portalweb.netlify.app/aplikasi/libra-music/)
-*   📦 **GitHub Releases (Mirror & Changelog):** [https://github.com/Libra2694/LibraMusic/releases](https://github.com/Libra2694/LibraMusic/releases)
+Pilih salah satu link berikut untuk download APK siap pakai:
+* **Web Portal Resmi (Rekomendasi):** [https://libra-portalweb.netlify.app/aplikasi/libra-music/](https://libra-portalweb.netlify.app/aplikasi/libra-music/)
+* **GitHub Releases (Mirror & Changelog):** [https://github.com/Libra2694/LibraMusic/releases](https://github.com/Libra2694/LibraMusic/releases)
 
-**Cara Pemasangan:**
-1. Unduh file APK rilis terbaru (**`LibraMusic-v1.16.9.apk`**) dari Web Portal atau GitHub Releases.
-2. Buka file APK tersebut di ponsel Android Anda dan izinkan instalasi aplikasi dari sumber ini (*Install from Unknown Sources*).
-3. Buka aplikasi dan nikmati jutaan musik favorit Anda secara gratis dan bebas iklan!
+**Cara Pasang:**
+1. Download file **`LibraMusic-v1.16.9.apk`** dari Web Portal atau GitHub Releases.
+2. Buka file APK di HP Android, lalu izinkan instalasi dari sumber tidak dikenal (*Install from Unknown Sources*) jika diminta.
+3. Selesai—aplikasi langsung bisa dipakai tanpa login.
 
-### 📋 Spesifikasi & Persyaratan Sistem
-*   **Platform:** Android (ARM64 / ARMv7 / x86_64)
-*   **Ukuran Aplikasi:** ~51.5 MB
-*   **Versi Rilis Saat Ini:** `v1.16.9` (Release Build, Obfuscated)
-*   **Koneksi:** Membutuhkan internet untuk streaming lagu dan sinkronisasi lirik (koleksi favorit & riwayat tersimpan secara lokal).
-
----
-
-## 🔒 Privasi & Keamanan (Privacy & Security)
-
-Libra Music sangat menjunjung tinggi privasi pengguna:
-- **Tanpa Pendaftaran:** Tidak memerlukan registrasi, login, nomor telepon, atau akun Google.
-- **Tanpa Pelacak Komersial:** Aplikasi ini murni bebas dari Google AdMob, Facebook Ads, atau SDK analitik pihak ketiga.
-- Kebijakan privasi lengkap dapat dibaca di: 👉 **[PRIVACY_POLICY.md](PRIVACY_POLICY.md)**
+### Spesifikasi
+* **Platform:** Android (ARM64 / ARMv7 / x86_64)
+* **Ukuran File:** ~51.5 MB
+* **Versi Saat Ini:** `v1.16.9` (Release Build, Obfuscated)
+* **Koneksi:** Perlu internet untuk streaming dan memuat lirik (daftar favorit & riwayat tersimpan lokal).
 
 ---
 
-## 🛡️ License & Developed By
+## Privasi & Keamanan
 
-*   **Developer:** Libra Tech Team
-*   **Website & Portal:** [https://libra-portalweb.netlify.app/aplikasi/libra-music/](https://libra-portalweb.netlify.app/aplikasi/libra-music/)
-*   **Repository:** [https://github.com/Libra2694/LibraMusic](https://github.com/Libra2694/LibraMusic)
-*   **Support & Traktir Kopi:** [https://saweria.co/libra2694](https://saweria.co/libra2694)
-*   **License:** [MIT License](LICENSE) - Bebas digunakan dan dikembangkan untuk kebaikan bersama.
+* **Tanpa Akun:** Tidak perlu daftar, login, nomor HP, atau akun Google.
+* **Bebas Pelacak:** Tidak ada SDK iklan atau analitik pihak ketiga di dalam aplikasi.
+* **Kebijakan Lengkap:** Baca di [PRIVACY_POLICY.md](PRIVACY_POLICY.md).
 
-*Dibuat dengan dedikasi untuk penikmat musik yang menginginkan kesederhanaan, keindahan visual, dan kebebasan mendengarkan tanpa gangguan.*
+---
+
+## Lisensi & Pengembang
+
+* **Developer:** Libra Tech Team
+* **Web Portal:** [https://libra-portalweb.netlify.app/aplikasi/libra-music/](https://libra-portalweb.netlify.app/aplikasi/libra-music/)
+* **Repository:** [https://github.com/Libra2694/LibraMusic](https://github.com/Libra2694/LibraMusic)
+* **Traktir Kopi / Support:** [https://saweria.co/libra2694](https://saweria.co/libra2694)
+* **License:** [MIT License](LICENSE)
